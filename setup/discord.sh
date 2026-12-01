@@ -9,7 +9,7 @@ fetch() {
     trap "rm -rf '$tmp'" EXIT
     cd "$tmp"
 
-    wget -O discord.tar.gz "https://discord.com/api/download?platform=linux&format=tar.gz"
+    wget -O discord.tar.gz "https://discord.com/api/downloads/distributions/app/installers/latest?channel=stable&platform=linux&arch=x64&format=tar.gz"
     tar xf discord.tar.gz
     mkdir -p "$prefix"
     mv Discord/* "$prefix"
