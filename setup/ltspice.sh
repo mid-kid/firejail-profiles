@@ -32,6 +32,5 @@ esac
 
 if [ ! -d "$prefix/drive_c" ]; then
     setup
-else
-    run "$@"
 fi
+run "$@"
